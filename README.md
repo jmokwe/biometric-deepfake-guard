@@ -26,4 +26,6 @@ End-to-end facial biometric verification and deepfake detection system built wit
 
 ## Future Goals
 
-1. Working Web Application login with face verification with Deepfake or spoof detection integrated 
+a. Add more precision to the model. It can efficiently verify but needs further refining.
+b. Add more aestheticism to the prototype (e.g. color scheme, text, format, etc.)
+
