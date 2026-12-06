@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.venv/
+enrolled/
+lfw_samples/
+*.npy
