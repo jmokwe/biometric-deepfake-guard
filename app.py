@@ -113,5 +113,51 @@ with gr.Blocks(title="Biometric Deepfake Guard") as demo:
         l_btn.click(login, [l_user, l_img, l_attack, sim_thr, fake_thr],
                     [l_decision, l_scores])
 
+
 if __name__ == "__main__":
-    demo.launch()
+    custom_theme = gr.themes.Default(
+        font=[gr.themes.GoogleFont("Playfair Display"), "Times New Roman", "serif"],
+        font_mono=[gr.themes.GoogleFont("DM Serif Display"), "Georgia", "serif"],
+    )
+
+    custom_css = """
+:root, .dark, body.dark {
+    /* Clean White Background & Light Cards */
+    --body-background-fill: #FFFFFF !important;
+    --background-fill-primary: #FFFFFF !important;
+    --background-fill-secondary: #F8FAFC !important;
+    --block-background-fill: #F8FAFC !important;
+    --block-label-background-fill: #F1F5F9 !important;
+    --input-background-fill: #FFFFFF !important;
+    --border-color-primary: #CBD5E1 !important;
+
+    /* Crisp Black Text Everywhere */
+    --body-text-color: #111827 !important;
+    --body-text-color-subdued: #374151 !important;
+    --block-label-text-color: #111827 !important;
+    --block-title-text-color: #111827 !important;
+
+    /* Primary Buttons & Accents: Canary (#E7DD6A) Text on Royal Blue (#2B4789) */
+    --color-accent: #2B4789 !important;
+    --color-accent-soft: rgba(43, 71, 137, 0.12) !important;
+    --button-primary-background-fill: #2B4789 !important;
+    --button-primary-background-fill-hover: #21376b !important;
+    --button-primary-text-color: #E7DD6A !important;
+    --slider-color: #2B4789 !important;
+
+    /* Secondary Buttons: Soft Neutral Gray with Black Text */
+    --button-secondary-background-fill: #E2E8F0 !important;
+    --button-secondary-background-fill-hover: #CBD5E1 !important;
+    --button-secondary-text-color: #111827 !important;
+}
+
+/* Apply Abril Fatface specifically to the main title */
+.gradio-container h1,
+.gradio-container h1 * {
+    font-family: 'DM Serif Display', Georgia, serif !important;
+    font-weight: 400 !important;
+    font-size: 2.3rem !important;
+    letter-spacing: 0.5px !important;
+}
+"""
+    demo.launch(theme=custom_theme, css=custom_css)
