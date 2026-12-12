@@ -105,8 +105,8 @@ with gr.Blocks(title="Biometric Deepfake Guard") as demo:
         l_attack = gr.Dropdown(ATTACK_TYPES, value="genuine",
                                label="Trial type (for results log)")
         with gr.Row():
-            sim_thr = gr.Slider(0.0, 1.0, value=0.6, step=0.01, label="Similarity threshold")
-            fake_thr = gr.Slider(0.0, 1.0, value=0.5, step=0.01, label="Fake threshold")
+            sim_thr = gr.Slider(0.0, 1.0, value=0.85, step=0.01, label="Similarity threshold")
+            fake_thr = gr.Slider(0.0, 1.0, value=0.15, step=0.01, label="Fake threshold")
         l_btn = gr.Button("Verify", variant="primary")
         l_decision = gr.Textbox(label="Decision", interactive=False)
         l_scores = gr.JSON(label="Scores")
