@@ -27,7 +27,6 @@ End-to-end facial biometric verification and deepfake detection system built wit
 ## Future Goals
 
 a. Add more precision to the model. It can efficiently verify but needs further refining.  
-b. Add more aestheticism to the prototype (e.g. color scheme, text, format, etc.)
 
 ## Models & Datasets Used
 
